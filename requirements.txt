@@ -1,0 +1,10 @@
+flask
+pypdf
+faiss-cpu
+sentence-transformers
+langchain
+langchain-community
+langchain-text-splitters
+transformers
+torch
+sentencepiece
